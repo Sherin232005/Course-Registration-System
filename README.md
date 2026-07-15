@@ -179,3 +179,6 @@ Course-Registration-System
 - MySQL Database Integration
 
 ---
+## 👩‍💻 Author
+
+**Sherinsweety**
